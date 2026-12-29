@@ -1,0 +1,1 @@
+# FutaoPlugins-Release
